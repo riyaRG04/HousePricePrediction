@@ -44,5 +44,5 @@ The dataset used is the **King County housing dataset**, which includes features
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/riyaRG04/Regression_HousePricePrediction.git
-   cd Regression_HousePricePrediction
+   git clone https://github.com/riyaRG04/HousePricePrediction.git
+   cd HousePricePrediction
